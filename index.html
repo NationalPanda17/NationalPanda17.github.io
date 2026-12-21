@@ -5,212 +5,241 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta
       name="description"
-      content="Welcome to the Panda Playground, a bamboo-forest home for NationalPanda17's projects."
+      content="Panda Playground Studios is an independent studio making strategy games and tools that run in your browser. Every project is open source."
     >
-    <meta name="theme-color" content="#173b2a">
-    <title>Panda Playground | NationalPanda17</title>
+    <meta name="theme-color" content="#080c18">
+    <title>Panda Playground Studios</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%23080c18'/%3E%3Ccircle cx='11' cy='12' r='5' fill='%23e8ecf7'/%3E%3Ccircle cx='29' cy='12' r='5' fill='%23e8ecf7'/%3E%3Ccircle cx='20' cy='22' r='12' fill='%23e8ecf7'/%3E%3Cellipse cx='15' cy='21' rx='3' ry='4.4' transform='rotate(28 15 21)' fill='%23080c18'/%3E%3Cellipse cx='25' cy='21' rx='3' ry='4.4' transform='rotate(-28 25 21)' fill='%23080c18'/%3E%3Cellipse cx='20' cy='27.5' rx='2.4' ry='1.6' fill='%23080c18'/%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Unbounded:wght@400;600;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
+    <a class="skip-link" href="#games">Skip to games</a>
+
     <header class="site-header">
-      <a class="wordmark" href="#top" aria-label="Panda Playground home">
-        <svg class="wordmark-icon" viewBox="0 0 40 40" aria-hidden="true">
-          <circle cx="10" cy="10" r="7" fill="#17231c"/>
-          <circle cx="30" cy="10" r="7" fill="#17231c"/>
-          <circle cx="20" cy="22" r="15" fill="#fffdf6"/>
-          <ellipse cx="14" cy="20" rx="4" ry="5.5" transform="rotate(28 14 20)" fill="#17231c"/>
-          <ellipse cx="26" cy="20" rx="4" ry="5.5" transform="rotate(-28 26 20)" fill="#17231c"/>
-          <circle cx="15" cy="20" r="1.3" fill="white"/>
-          <circle cx="25" cy="20" r="1.3" fill="white"/>
-          <ellipse cx="20" cy="27" rx="3" ry="2" fill="#17231c"/>
+      <a class="brand" href="#top" aria-label="Panda Playground Studios home">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+          <circle cx="11" cy="12" r="5" fill="currentColor"/>
+          <circle cx="29" cy="12" r="5" fill="currentColor"/>
+          <circle cx="20" cy="22" r="12" fill="currentColor"/>
+          <ellipse cx="15" cy="21" rx="3" ry="4.4" transform="rotate(28 15 21)" fill="var(--space)"/>
+          <ellipse cx="25" cy="21" rx="3" ry="4.4" transform="rotate(-28 25 21)" fill="var(--space)"/>
+          <ellipse cx="20" cy="27.5" rx="2.4" ry="1.6" fill="var(--space)"/>
         </svg>
-        <span>Panda <strong>Playground</strong></span>
+        <span class="brand-name">Panda Playground <span>Studios</span></span>
       </a>
-      <a class="header-link" href="#projects">Explore projects <span aria-hidden="true">↓</span></a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="#games">Games</a>
+        <a href="#tools">Tools</a>
+        <a href="#studio">Studio</a>
+        <a class="nav-github" href="https://github.com/NationalPanda17">GitHub</a>
+      </nav>
     </header>
 
     <main id="top">
       <section class="hero" aria-labelledby="page-title">
         <div class="hero-copy">
-          <p class="eyebrow"><span class="bamboo-dot" aria-hidden="true"></span> A LITTLE CORNER OF THE FOREST</p>
-          <h1 id="page-title">Panda<br><span>Playground</span></h1>
+          <h1 id="page-title">Panda Playground Studios</h1>
           <p class="hero-text">
-            Wander through a few projects growing in this bamboo grove.
+            Deep strategy games that run in your browser. No installs, no accounts, and every line of code is open source.
           </p>
-          <a class="hero-link" href="#projects">
-            <span>Explore the projects</span>
-            <span class="hero-link-icon" aria-hidden="true">↘</span>
-          </a>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#games">Browse the games</a>
+            <a class="button button-ghost" href="https://github.com/NationalPanda17">See the code on GitHub</a>
+          </div>
         </div>
 
-        <div class="forest-art">
-          <svg viewBox="0 0 620 500" role="img" aria-labelledby="panda-title panda-description">
-            <title id="panda-title">A panda resting among bamboo</title>
-            <desc id="panda-description">A cheerful panda sits in a green bamboo grove with leafy stalks all around.</desc>
+        <div class="emblem" aria-hidden="true">
+          <svg viewBox="0 0 400 400">
             <defs>
-              <linearGradient id="forest-glow" x1="0" x2="1" y1="0" y2="1">
-                <stop offset="0" stop-color="#52794c"/>
-                <stop offset="1" stop-color="#244b34"/>
+              <radialGradient id="emblem-glow" cx="50%" cy="50%" r="50%">
+                <stop offset="0" stop-color="#7c8cff" stop-opacity=".42"/>
+                <stop offset=".55" stop-color="#7c8cff" stop-opacity=".08"/>
+                <stop offset="1" stop-color="#7c8cff" stop-opacity="0"/>
+              </radialGradient>
+              <linearGradient id="emblem-face" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0" stop-color="#f4f6ff"/>
+                <stop offset="1" stop-color="#c9d1f0"/>
               </linearGradient>
             </defs>
-            <circle cx="330" cy="245" r="192" fill="url(#forest-glow)" opacity=".55"/>
-            <path d="M66 421c67-49 140-48 205-7 54-41 136-48 211-4 38-23 74-23 113-5v95H66z" fill="#285038"/>
-
-            <g fill="#86ad67">
-              <rect x="82" y="46" width="21" height="421" rx="10"/>
-              <rect x="112" y="122" width="15" height="345" rx="8" opacity=".8"/>
-              <rect x="498" y="35" width="23" height="432" rx="11"/>
-              <rect x="535" y="118" width="16" height="349" rx="8" opacity=".8"/>
+            <circle cx="200" cy="200" r="200" fill="url(#emblem-glow)"/>
+            <g class="orbit orbit-outer" fill="none" stroke="#9ee7ff" stroke-opacity=".5">
+              <circle cx="200" cy="200" r="182" stroke-dasharray="2 9"/>
+              <path d="M200 10v16M200 374v16M10 200h16M374 200h16" stroke-width="2"/>
             </g>
-            <g stroke="#d4eaa1" stroke-width="3" opacity=".65">
-              <path d="M82 140h21m-21 132h21m-21 132h21M112 221h15m-15 119h15M498 129h23m-23 140h23m-23 136h23M535 222h16m-16 120h16"/>
+            <g class="orbit orbit-inner" fill="none" stroke="#7c8cff">
+              <circle cx="200" cy="200" r="150" stroke-opacity=".35"/>
+              <path d="M200 50a150 150 0 0 1 130 75" stroke="#9ee7ff" stroke-width="3" stroke-linecap="round"/>
+              <circle cx="330" cy="125" r="5" fill="#9ee7ff" stroke="none"/>
             </g>
-            <g fill="#9cc978">
-              <path d="M91 112C45 91 37 62 44 43c26 9 44 31 47 69Zm12-28c8-41 31-59 53-61 1 27-16 50-53 61Zm-8 128c-43-17-55-41-53-62 27 7 47 27 53 62Zm11-23c14-38 39-52 60-50-3 27-23 47-60 50Zm-1"/>
-            </g>
-
-            <ellipse cx="327" cy="428" rx="148" ry="19" fill="#173b2a" opacity=".45"/>
-            <path d="M238 309c-19 20-31 50-29 88 2 48 32 77 112 77s110-29 112-77c2-38-10-68-29-88Z" fill="#202820"/>
-            <ellipse cx="321" cy="381" rx="64" ry="80" fill="#fffdf6"/>
-            <ellipse cx="247" cy="370" rx="34" ry="48" transform="rotate(28 247 370)" fill="#202820"/>
-            <ellipse cx="395" cy="370" rx="34" ry="48" transform="rotate(-28 395 370)" fill="#202820"/>
-            <ellipse cx="321" cy="283" rx="91" ry="81" fill="#fffdf6"/>
-            <circle cx="253" cy="226" r="31" fill="#202820"/>
-            <circle cx="389" cy="226" r="31" fill="#202820"/>
-            <ellipse cx="284" cy="282" rx="20" ry="27" transform="rotate(25 284 282)" fill="#202820"/>
-            <ellipse cx="358" cy="282" rx="20" ry="27" transform="rotate(-25 358 282)" fill="#202820"/>
-            <circle cx="289" cy="279" r="5" fill="#fffdf6"/>
-            <circle cx="353" cy="279" r="5" fill="#fffdf6"/>
-            <ellipse cx="321" cy="312" rx="12" ry="8" fill="#202820"/>
-            <path d="M321 320c-2 10-10 13-18 10m18-10c2 10 10 13 18 10" fill="none" stroke="#202820" stroke-linecap="round" stroke-width="3"/>
-            <circle cx="269" cy="313" r="9" fill="#efb2a0" opacity=".62"/>
-            <circle cx="373" cy="313" r="9" fill="#efb2a0" opacity=".62"/>
-
-            <g transform="translate(18 44) rotate(-28 426 322)">
-              <rect x="417" y="267" width="15" height="112" rx="7" fill="#badb7d"/>
-              <path d="M417 292h15m-15 34h15m-15 34h15" stroke="#618d4c" stroke-width="3"/>
-              <path d="M424 275c-32-14-38-31-34-44 20 5 34 21 34 44Zm1 15c19-25 37-29 50-22-9 17-25 25-50 22Z" fill="#9fc871"/>
+            <circle cx="200" cy="200" r="118" fill="#0e1426" stroke="#7c8cff" stroke-opacity=".45"/>
+            <g>
+              <circle cx="146" cy="146" r="27" fill="url(#emblem-face)"/>
+              <circle cx="254" cy="146" r="27" fill="url(#emblem-face)"/>
+              <circle cx="200" cy="212" r="74" fill="url(#emblem-face)"/>
+              <ellipse cx="171" cy="206" rx="17" ry="25" transform="rotate(28 171 206)" fill="#080c18"/>
+              <ellipse cx="229" cy="206" rx="17" ry="25" transform="rotate(-28 229 206)" fill="#080c18"/>
+              <circle cx="175" cy="203" r="6" fill="#9ee7ff"/>
+              <circle cx="225" cy="203" r="6" fill="#9ee7ff"/>
+              <ellipse cx="200" cy="240" rx="11" ry="7" fill="#080c18"/>
+              <path d="M200 247c-2 9-9 12-16 9m16-9c2 9 9 12 16 9" fill="none" stroke="#080c18" stroke-width="3" stroke-linecap="round"/>
             </g>
           </svg>
         </div>
-        <div class="hero-stamp" aria-hidden="true"><span>TAKE A BREATH</span><span class="stamp-leaf">✳</span><span>STAY A WHILE</span></div>
       </section>
 
-      <section class="projects" id="projects" aria-labelledby="projects-title">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">FRESH FROM THE GROVE</p>
-            <h2 id="projects-title">Projects to explore<span class="heading-period">.</span></h2>
+      <section class="games" id="games" aria-labelledby="games-title">
+        <div class="section-head">
+          <h2 id="games-title">Games</h2>
+          <p>Three strategy games, each playable in a browser tab right now.</p>
+        </div>
+
+        <article class="game">
+          <div class="game-art art-star" aria-hidden="true">
+            <svg viewBox="0 0 480 300" preserveAspectRatio="xMidYMid slice">
+              <rect width="480" height="300" fill="#0b1124"/>
+              <g fill="#e8ecf7">
+                <circle cx="40" cy="38" r="1.2"/><circle cx="120" cy="82" r="1"/><circle cx="210" cy="30" r="1.4"/>
+                <circle cx="300" cy="70" r="1"/><circle cx="420" cy="40" r="1.2"/><circle cx="455" cy="130" r="1"/>
+                <circle cx="70" cy="160" r="1"/><circle cx="160" cy="230" r="1.3"/><circle cx="260" cy="150" r="1"/>
+                <circle cx="350" cy="250" r="1.2"/><circle cx="25" cy="270" r="1"/><circle cx="390" cy="185" r="1"/>
+              </g>
+              <circle cx="470" cy="330" r="190" fill="#1a2350"/>
+              <circle cx="470" cy="330" r="190" fill="none" stroke="#7c8cff" stroke-opacity=".6"/>
+              <circle cx="470" cy="330" r="220" fill="none" stroke="#7c8cff" stroke-opacity=".15"/>
+              <g fill="#9ee7ff">
+                <path d="M150 140l26 9-26 9 6-9z"/>
+                <path d="M118 112l20 7-20 7 5-7z" opacity=".75"/>
+                <path d="M122 172l20 7-20 7 5-7z" opacity=".75"/>
+              </g>
+              <g stroke="#9ee7ff" stroke-opacity=".35" stroke-width="2">
+                <path d="M60 149h88M40 119h76M44 179h76"/>
+              </g>
+              <g fill="none" stroke="#ff8a7a" stroke-opacity=".8">
+                <path d="M330 92l-12 7 12 7 12-7z"/>
+                <path d="M362 120l-12 7 12 7 12-7z"/>
+              </g>
+            </svg>
           </div>
-          <p class="project-count"><span>05</span> little adventures</p>
+          <div class="game-info">
+            <p class="game-genre">Space real-time strategy</p>
+            <h3>Star Commander</h3>
+            <p>Real-time strategy set in space. Build a fleet and take the fight across the stars, straight from your browser with nothing to install.</p>
+            <div class="game-actions">
+              <a class="button button-primary" href="https://nationalpanda17.github.io/space-rts/">Play Star Commander</a>
+              <a class="text-link" href="https://github.com/NationalPanda17/space-rts">Source code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="game">
+          <div class="game-art art-defense" aria-hidden="true">
+            <svg viewBox="0 0 480 300" preserveAspectRatio="xMidYMid slice">
+              <rect width="480" height="300" fill="#0b1124"/>
+              <g fill="none" stroke="#7c8cff" stroke-opacity=".28">
+                <circle cx="240" cy="300" r="70"/><circle cx="240" cy="300" r="140"/>
+                <circle cx="240" cy="300" r="210"/><circle cx="240" cy="300" r="280"/>
+                <path d="M240 300L40 20M240 300V0M240 300L440 20"/>
+              </g>
+              <path class="sweep" d="M240 300L240 20A280 280 0 0 1 400 70Z" fill="#9ee7ff" fill-opacity=".1"/>
+              <g fill="none" stroke-width="2" stroke-linecap="round">
+                <path d="M30 40Q150 60 232 150" stroke="#ff8a7a" stroke-dasharray="4 6"/>
+                <path d="M470 60Q350 70 300 150" stroke="#ff8a7a" stroke-dasharray="4 6"/>
+                <path d="M240 290Q236 210 232 150" stroke="#9ee7ff"/>
+                <path d="M250 290Q280 200 300 150" stroke="#9ee7ff"/>
+              </g>
+              <g fill="none" stroke="#9ee7ff">
+                <circle cx="232" cy="150" r="9"/><circle cx="232" cy="150" r="16" stroke-opacity=".4"/>
+                <circle cx="300" cy="150" r="9"/><circle cx="300" cy="150" r="16" stroke-opacity=".4"/>
+              </g>
+            </svg>
+          </div>
+          <div class="game-info">
+            <p class="game-genre">Strategy simulation</p>
+            <h3>Missile Defense Simulator</h3>
+            <p>Defend seven regions with real-world air defenses, radars and satellites against raids ranging from drones to hypersonic gliders. Play a five-minute Quick Battle, a full campaign, or learn the ropes in the Training Academy. Runs in the browser, offline, or as a desktop app.</p>
+            <div class="game-actions">
+              <a class="button button-primary" href="https://nationalpanda17.github.io/missile-defense-simulator/">Play Missile Defense Simulator</a>
+              <a class="text-link" href="https://github.com/NationalPanda17/missile-defense-simulator">Source code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="game">
+          <div class="game-art art-forge" aria-hidden="true">
+            <svg viewBox="0 0 480 300" preserveAspectRatio="xMidYMid slice">
+              <rect width="480" height="300" fill="#0b1124"/>
+              <g stroke="#7c8cff" stroke-opacity=".14">
+                <path d="M0 50h480M0 100h480M0 150h480M0 200h480M0 250h480M60 0v300M120 0v300M180 0v300M240 0v300M300 0v300M360 0v300M420 0v300"/>
+              </g>
+              <g fill="none" stroke="#9ee7ff" stroke-opacity=".7" stroke-width="2">
+                <path d="M60 250L120 200 180 200 240 150 300 150 360 100 420 50"/>
+                <path d="M60 100L120 150 180 200"/>
+                <path d="M300 250L300 150"/>
+                <path d="M240 150L240 50 360 50 360 100"/>
+              </g>
+              <g fill="#0b1124" stroke="#9ee7ff" stroke-width="2">
+                <rect x="52" y="242" width="16" height="16"/>
+                <rect x="52" y="92" width="16" height="16"/>
+                <rect x="292" y="242" width="16" height="16"/>
+                <circle cx="120" cy="200" r="7"/><circle cx="180" cy="200" r="7"/>
+                <circle cx="240" cy="150" r="7"/><circle cx="300" cy="150" r="7"/>
+                <circle cx="240" cy="50" r="7"/><circle cx="360" cy="100" r="7"/>
+              </g>
+              <path d="M420 34l14 16-14 16-14-16z" fill="#ff8a7a"/>
+            </svg>
+          </div>
+          <div class="game-info">
+            <p class="game-genre">Industry strategy</p>
+            <h3>Forge Command</h3>
+            <p>Run a fictional nation's munitions industry in pausable real time, from the mine to the launcher. Manage supply chains across 65 sites, keep towns and unions on side, and outbuild a rival power, in a newly generated country every game.</p>
+            <div class="game-actions">
+              <a class="button button-primary" href="https://nationalpanda17.github.io/forge-command/">Play Forge Command</a>
+              <a class="text-link" href="https://github.com/NationalPanda17/forge-command">Source code</a>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section class="tools" id="tools" aria-labelledby="tools-title">
+        <div class="section-head">
+          <h2 id="tools-title">Tools and sites</h2>
+          <p>Side projects from the studio, built for everyday use.</p>
         </div>
-
-        <div class="project-list">
-          <article class="project-card">
-            <span class="project-number">01</span>
-            <div class="project-content">
-              <p class="project-type">FIRST PROJECT <span aria-hidden="true">·</span> PROJECT REPOSITORY</p>
-              <h3>Understanding Outbreaks</h3>
-              <p class="project-description">The first project in the Panda Playground.</p>
-            </div>
-            <div class="project-action">
-              <a href="https://www.understandingoutbreaks.com/" aria-label="Launch Understanding Outbreaks">
-                <span>Launch website</span><span class="arrow" aria-hidden="true">↗</span>
-              </a>
-              <a href="https://github.com/NationalPanda17/UnderstandingOutbreaks" aria-label="View Understanding Outbreaks source on GitHub">
-                <span>GitHub repo</span><span class="arrow" aria-hidden="true">↗</span>
-              </a>
+        <div class="tool-grid">
+          <article class="tool">
+            <h3>MetaScrub</h3>
+            <p>See and remove the hidden metadata in photos, videos and documents. Everything happens in your browser, so your files never leave your device.</p>
+            <div class="game-actions">
+              <a class="button button-ghost" href="https://nationalpanda17.github.io/metascrub/">Open MetaScrub</a>
+              <a class="text-link" href="https://github.com/NationalPanda17/metascrub">Source code</a>
             </div>
           </article>
-
-          <article class="project-card">
-            <span class="project-number">02</span>
-            <div class="project-content">
-              <p class="project-type">SPACE RTS GAME</p>
-              <h3>Star Commander</h3>
-              <p class="project-description">Real-time strategy game set in space. Runs in the browser, no install.</p>
-            </div>
-            <div class="project-action">
-              <a href="https://nationalpanda17.github.io/space-rts/" aria-label="Play Star Commander">
-                <span>Play game</span><span class="arrow" aria-hidden="true">↗</span>
-              </a>
-              <a href="https://github.com/NationalPanda17/space-rts" aria-label="View Star Commander source on GitHub">
-                <span>GitHub repo</span><span class="arrow" aria-hidden="true">↗</span>
-              </a>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <span class="project-number">03</span>
-            <div class="project-content">
-              <p class="project-type">BROWSER PRIVACY TOOL</p>
-              <h3>MetaScrub</h3>
-              <p class="project-description">See and remove hidden metadata from photos, videos, and documents right in your browser.</p>
-            </div>
-            <div class="project-action">
-              <a href="https://nationalpanda17.github.io/metascrub/" aria-label="Use MetaScrub in your browser">
-                <span>Try MetaScrub</span><span class="arrow" aria-hidden="true">↗</span>
-              </a>
-              <a href="https://github.com/NationalPanda17/metascrub" aria-label="View MetaScrub source on GitHub">
-                <span>GitHub repo</span><span class="arrow" aria-hidden="true">↗</span>
-              </a>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <span class="project-number">04</span>
-            <div class="project-content">
-              <p class="project-type">BROWSER STRATEGY SIMULATION</p>
-              <h3>Missile Defense Simulator</h3>
-              <p class="project-description">Defend seven regions with real-world air defenses, radars and satellites against forecast raids, from Shahed drones to hypersonic gliders. Play a five-minute Quick Battle, a four-phase campaign, or a war of three linked campaigns where your losses and veteran crews carry over. Write your own raids against a computer defender, and learn in a guided Training Academy, in the browser, offline, or as a desktop app.</p>
-            </div>
-            <div class="project-action">
-              <a href="https://nationalpanda17.github.io/missile-defense-simulator/" aria-label="Play Missile Defense Simulator">
-                <span>Play simulation</span><span class="arrow" aria-hidden="true">↗</span>
-              </a>
-              <a href="https://github.com/NationalPanda17/missile-defense-simulator" aria-label="View Missile Defense Simulator source on GitHub">
-                <span>GitHub repo</span><span class="arrow" aria-hidden="true">↗</span>
-              </a>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <span class="project-number">05</span>
-            <div class="project-content">
-              <p class="project-type">BROWSER STRATEGY GAME</p>
-              <h3>Forge Command</h3>
-              <p class="project-description">Run a fictional nation's munitions industry in pausable real time, from the mine to the launcher to the demilitarization pit, in a new country every game, with its own coastline, mountains, rivers, cities and names generated from the seed. Every PAC-3 MSE, SM-6, Tamir, IRIS-T, Stinger, GMLRS and 155mm shell is the end of a supply chain simulated day by day across 65 sites and 49 materials, from iron pits, smelters and chemical plants to chip fabs, seeker makers and your own arsenals, all on a detailed map with trains, ships and trucks on the move, seasonal weather, a minimap and a night view. A rival power fields new weapons through your term, from drone swarms and supersonic cruise missiles to manoeuvring warheads and decoys, so intel and counter-research reshape what you build, and your own intelligence service can steal its plans, sabotage its programmes or disrupt its supply at the risk of exposure. Rounds age in depots, surveillance firings extend their life, and retired stock is refurbished or burned. Lay new rail lines, found your own plants on open land, bring sole-source parts in-house, and choose each round's design, from extended-range to long-life. Engineers are a scarce national resource: hire them from a market private firms also drain, keep them with better pay, and found academies to train more. On every arsenal floor, manage shifts, crew skill, morale and fatigue, safety and automation, and vet staff against the rival's spies, who sabotage plants, steal designs and leak stock figures. Each plant hires from its nearest town, so build housing where you need people, keep each town's union on side or face strikes that spread, and mothball a plant at a political cost. Every town has a mood toward you: new plants and rail lines need its permit, and angry towns protest at your gates or take you to court. Defend plant control systems, the rail booking system and your suppliers against the rival's hackers. Every region runs on its own power grid, where fuel shocks raise prices and blackouts stop lines unless your plants have generators. New rounds and designs must pass their firings at the test ranges before they are accepted. Shape the industry you build through doctrine forks that close the other path for good, from mass production or precision to lights-out factories or master craftsmen and visible deterrence or a shadow war. Every plant has a named manager whose trait shapes its output, safety or skill, whom you can promote, replace or lose to a private firm, and every union has a leader whose temper sets how its talks go. Find your way with grouped tabs that count what needs you, a home dashboard of trends and what changed since you last looked, a search bar for any site, material or command, one inbox for decisions and alerts, map hover cards and right-click quick actions, and pause rules you choose. Forecast every round a year ahead, trace any shortage down to the mine, follow an advisor that shows what each suggestion costs, advises on every decision, traces any shortage to its root cause and plans three months ahead, hand any part of the job to a chief of staff for a more relaxed game, learn each system from field notes as it first appears, and study a statistics room that charts where the money went and where your confidence came from. Put contracts out to tender while inflation erodes your budget, sign multi-year programmes and adopt standing policies. Keep the nations you buy from friendly, co-produce rounds with allies and sell abroad, and face the Defence Committee at a budget hearing every year, where promises you make are checked a year later, while the Auditor-General reviews your spending for waste and supplier overbilling. Two players can share one device, each running half the country. Play a four-chapter story with recurring characters and consequences that carry forward, a scored campaign across four scenarios or one you design and share as a code, term after term with a record book and a legacy that names your title, your industry and the moments that defined you, then carries a bonus you earned and the grudges you made into the next term, a guided tutorial or a free-play sandbox, with music that follows the mood of the game, a sound for every kind of event, a colour-blind-safe palette, larger text, keyboard shortcuts, named saves and offline play.</p>
-            </div>
-            <div class="project-action">
-              <a href="https://nationalpanda17.github.io/forge-command/" aria-label="Play Forge Command">
-                <span>Play game</span><span class="arrow" aria-hidden="true">↗</span>
-              </a>
-              <a href="https://github.com/NationalPanda17/forge-command" aria-label="View Forge Command source on GitHub">
-                <span>GitHub repo</span><span class="arrow" aria-hidden="true">↗</span>
-              </a>
+          <article class="tool">
+            <h3>Understanding Outbreaks</h3>
+            <p>A website for following infectious disease outbreaks, from the global picture down to a single outbreak.</p>
+            <div class="game-actions">
+              <a class="button button-ghost" href="https://www.understandingoutbreaks.com/">Visit the site</a>
+              <a class="text-link" href="https://github.com/NationalPanda17/UnderstandingOutbreaks">Source code</a>
             </div>
           </article>
         </div>
-        <p class="access-note"><span aria-hidden="true">●</span> All project repositories are public and open to explore.</p>
+      </section>
+
+      <section class="studio" id="studio" aria-labelledby="studio-title">
+        <h2 id="studio-title">About the studio</h2>
+        <p>
+          Panda Playground Studios is an independent studio that makes strategy games with real depth, built to open instantly in any modern browser. Every project is open source on GitHub, so you can read the code, report a bug or suggest an idea.
+        </p>
+        <a class="button button-ghost" href="https://github.com/NationalPanda17">Follow the studio on GitHub</a>
       </section>
     </main>
 
     <footer class="site-footer">
-      <a class="wordmark footer-wordmark" href="#top">
-        <svg class="wordmark-icon" viewBox="0 0 40 40" aria-hidden="true">
-          <circle cx="10" cy="10" r="7" fill="#17231c"/>
-          <circle cx="30" cy="10" r="7" fill="#17231c"/>
-          <circle cx="20" cy="22" r="15" fill="#fffdf6"/>
-          <ellipse cx="14" cy="20" rx="4" ry="5.5" transform="rotate(28 14 20)" fill="#17231c"/>
-          <ellipse cx="26" cy="20" rx="4" ry="5.5" transform="rotate(-28 26 20)" fill="#17231c"/>
-          <circle cx="15" cy="20" r="1.3" fill="white"/>
-          <circle cx="25" cy="20" r="1.3" fill="white"/>
-          <ellipse cx="20" cy="27" rx="3" ry="2" fill="#17231c"/>
-        </svg>
-        <span>Panda <strong>Playground</strong></span>
-      </a>
-      <p>A quiet place to explore.</p>
-      <a class="back-to-top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+      <span>© 2026 Panda Playground Studios</span>
+      <a href="#top">Back to top</a>
     </footer>
   </body>
 </html>
