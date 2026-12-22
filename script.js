@@ -1,11 +1,11 @@
 (() => {
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-  // Starfield behind the hero
-  const canvas = document.querySelector(".starfield");
+  // Fireflies drifting through the bamboo
+  const canvas = document.querySelector(".fireflies");
   if (canvas && canvas.getContext) {
     const ctx = canvas.getContext("2d");
-    let stars = [];
+    let flies = [];
     let width = 0;
     let height = 0;
     let running = false;
@@ -17,33 +17,46 @@
       canvas.width = width * ratio;
       canvas.height = height * ratio;
       ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
-      const count = Math.round((width * height) / 5200);
-      stars = Array.from({ length: count }, () => ({
+      const count = Math.max(18, Math.round((width * height) / 22000));
+      flies = Array.from({ length: count }, () => ({
         x: Math.random() * width,
-        y: Math.random() * height,
-        z: Math.random() * 0.8 + 0.2,
+        y: height * (0.25 + Math.random() * 0.75),
+        r: Math.random() * 1.4 + 1,
+        vx: (Math.random() - 0.5) * 0.25,
+        vy: -(Math.random() * 0.18 + 0.04),
         t: Math.random() * Math.PI * 2,
+        speed: Math.random() * 0.8 + 0.6,
       }));
       draw(0);
     };
 
     const draw = (time) => {
       ctx.clearRect(0, 0, width, height);
-      for (const s of stars) {
-        const twinkle = reduceMotion ? 1 : 0.6 + 0.4 * Math.sin(s.t + time / 900);
-        ctx.globalAlpha = s.z * twinkle;
-        ctx.fillStyle = s.z > 0.85 ? "#9ee7ff" : "#e8ecf7";
-        const size = s.z * 1.6;
-        ctx.fillRect(s.x, s.y, size, size);
+      for (const f of flies) {
+        const glow = reduceMotion ? 0.7 : Math.max(0, Math.sin(f.t + (time / 1000) * f.speed));
+        if (glow < 0.05) continue;
+        const g = ctx.createRadialGradient(f.x, f.y, 0, f.x, f.y, f.r * 7);
+        g.addColorStop(0, `rgba(230, 248, 170, ${0.9 * glow})`);
+        g.addColorStop(0.25, `rgba(199, 232, 143, ${0.35 * glow})`);
+        g.addColorStop(1, "rgba(199, 232, 143, 0)");
+        ctx.fillStyle = g;
+        ctx.beginPath();
+        ctx.arc(f.x, f.y, f.r * 7, 0, Math.PI * 2);
+        ctx.fill();
       }
-      ctx.globalAlpha = 1;
     };
 
     const tick = (time) => {
       if (!running) return;
-      for (const s of stars) {
-        s.x -= s.z * 0.12;
-        if (s.x < 0) s.x += width;
+      for (const f of flies) {
+        f.x += f.vx + Math.sin(time / 1700 + f.t) * 0.15;
+        f.y += f.vy;
+        if (f.y < height * 0.15) {
+          f.y = height + 10;
+          f.x = Math.random() * width;
+        }
+        if (f.x < -10) f.x = width + 10;
+        if (f.x > width + 10) f.x = -10;
       }
       draw(time);
       requestAnimationFrame(tick);
