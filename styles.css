@@ -853,6 +853,12 @@ ul {
   }
 }
 
+@media (max-width: 380px) {
+  .site-header .brand-name {
+    display: none;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
