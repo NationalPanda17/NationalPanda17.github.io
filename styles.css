@@ -148,17 +148,6 @@ ul {
   right: 0;
 }
 
-.site-nav .nav-github {
-  border: 1px solid var(--line);
-  border-radius: 6px;
-  color: var(--text);
-  padding: 5px 14px;
-}
-
-.site-nav .nav-github:hover {
-  border-color: var(--jade);
-}
-
 /* Shared */
 
 .games,
@@ -200,20 +189,6 @@ ul {
 .button-ghost:hover {
   background: rgb(199 232 143 / 8%);
   border-color: var(--bamboo);
-}
-
-.text-link {
-  color: var(--muted);
-  font-size: 15px;
-  font-weight: 500;
-  text-decoration: underline;
-  text-decoration-color: rgb(157 179 164 / 40%);
-  text-underline-offset: 4px;
-}
-
-.text-link:hover {
-  color: var(--text);
-  text-decoration-color: var(--bamboo);
 }
 
 .section-head,
@@ -701,7 +676,7 @@ ul {
   display: grid;
   gap: 0;
   list-style: none;
-  margin: 36px 0 40px;
+  margin: 36px 0 0;
   padding: 0;
 }
 
@@ -828,10 +803,14 @@ ul {
   }
 
   .site-nav {
-    gap: 18px;
+    gap: 16px;
   }
 
-  .site-nav a:not(.nav-github) {
+  .brand {
+    gap: 8px;
+  }
+
+  .site-header .brand-name span {
     display: none;
   }
 
